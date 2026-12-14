@@ -1,11 +1,15 @@
 import { Routes, Route } from 'react-router';
+import NavBar from './components/NavBar';
 import HomePage from './pages/HomePage';
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-    </Routes>
+    <>
+      <NavBar />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+      </Routes>
+    </>
   );
 }
 
